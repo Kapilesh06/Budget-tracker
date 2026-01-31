@@ -3,19 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <title>Budget Tracker</title>
-
-    <!-- CSS LINK -->
     <link rel="stylesheet" href="style.css">
-
-    <!-- Chart.js CDN -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
 
 <div class="app">
     <h2>Budget Tracker</h2>
-
-    <!-- Add Transaction -->
     <div class="add-transaction">
         <input type="text" id="text" placeholder="Description">
         <input type="number" id="amount" placeholder="Amount">
@@ -25,8 +19,6 @@
         </select>
         <button onclick="addData()">Add Transaction</button>
     </div>
-
-    <!-- Filter -->
     <div class="filter">
         <select id="filter" onchange="showData()">
             <option value="all">All</option>
@@ -34,22 +26,15 @@
             <option value="expense">Expense</option>
         </select>
     </div>
-
-    <!-- Transaction List -->
     <ul id="list"></ul>
-
-    <!-- Summary -->
     <div class="summary">
         <div class="box income">Income <br> ₹<span id="totalIncome">0</span></div>
         <div class="box expense">Expense <br> ₹<span id="totalExpense">0</span></div>
         <div class="box balance">Balance <br> ₹<span id="balance">0</span></div>
     </div>
-
-    <!-- Pie Chart -->
     <canvas id="chart"></canvas>
 </div>
-
-<!-- JS LINK -->
 <script src="script.js"></script>
 </body>
 </html>
+

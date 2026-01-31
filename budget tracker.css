@@ -4,7 +4,6 @@ body {
     min-height: 100vh;
 }
 
-/* Main App Card */
 .app {
     width: 420px;
     margin: 30px auto;
@@ -14,21 +13,18 @@ body {
     box-shadow: 0 10px 25px rgba(0,0,0,0.15);
 }
 
-/* Heading */
 h2 {
     text-align: center;
     color: #333;
     margin-bottom: 15px;
 }
 
-/* Add Transaction Section */
 .add-transaction {
     background: #f5f7ff;
     padding: 12px;
     border-radius: 8px;
 }
 
-/* Inputs & Select */
 .add-transaction input,
 .add-transaction select,
 .add-transaction button {
@@ -40,7 +36,6 @@ h2 {
     border: 1px solid #ccc;
 }
 
-/* Button */
 .add-transaction button {
     background: linear-gradient(135deg, #667eea, #764ba2);
     color: white;
@@ -55,7 +50,6 @@ h2 {
     opacity: 0.9;
 }
 
-/* Filter */
 .filter {
     margin: 12px 0;
 }
@@ -66,7 +60,6 @@ h2 {
     border-radius: 5px;
 }
 
-/* Transaction List */
 ul {
     list-style: none;
     padding: 0;
@@ -92,7 +85,6 @@ li.expense {
     color: #4a0e1a;
 }
 
-/* Summary Boxes */
 .summary {
     display: flex;
     justify-content: space-between;
@@ -122,12 +114,10 @@ li.expense {
     background: linear-gradient(135deg, #1e3c72, #2a5298);
 }
 
-/* Pie Chart */
 canvas {
     margin: 20px 0;
 }
 
-/* Delete Button */
 button.delete {
     background: none;
     border: none;
@@ -135,3 +125,4 @@ button.delete {
     cursor: pointer;
     color: #333;
 }
+
